@@ -1,0 +1,89 @@
+/* Container styling - Neutral background like Chrome settings */
+.gradio-container {
+    background-color: #f1f3f4 !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Header styling - Clean and professional */
+h2 {
+    text-align: left !important;
+    color: #202124;
+    font-weight: 500 !important;
+    font-size: 22px !important;
+    margin-bottom: 24px !important;
+    padding-left: 10px;
+}
+
+/* Tab styling - Mimicking Chrome browser tabs */
+.tabs {
+    background: transparent !important;
+    border: none !important;
+}
+
+.tab-nav {
+    border-bottom: 1px solid #dadce0 !important;
+    margin-bottom: 24px !important;
+    gap: 8px;
+}
+
+.tab-nav button {
+    border-radius: 8px 8px 0 0 !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    font-weight: 500 !important;
+    color: #5f6368 !important;
+    background-color: transparent !important;
+}
+
+.tab-nav button.selected {
+    color: #1a73e8 !important; /* Chrome Blue */
+    background-color: #e8f0fe !important;
+    border-bottom: 3px solid #1a73e8 !important;
+}
+
+/* Image input - Card style with elevation */
+.image-container, .gr-box {
+    border-radius: 12px !important;
+    border: 1px solid #dadce0 !important;
+    background: white !important;
+    box-shadow: 0 1px 2px 0 rgba(60,64,67,.3), 0 1px 3px 1px rgba(60,64,67,.15) !important;
+}
+
+/* Primary Button - The classic 'Google Blue' button */
+button.primary {
+    background-color: #1a73e8 !important;
+    background-image: none !important; /* Remove previous gradients */
+    border: none !important;
+    border-radius: 4px !important;
+    color: white !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    box-shadow: 0 1px 2px 0 rgba(66,133,244,.3), 0 1px 3px 1px rgba(66,133,244,.15) !important;
+    transition: background-color 0.2s, box-shadow 0.2s !important;
+}
+
+button.primary:hover {
+    background-color: #1765cc !important;
+    box-shadow: 0 2px 6px 2px rgba(66,133,244,.3) !important;
+    transform: none !important;
+}
+
+/* Textbox - Material feel */
+textarea, input {
+    border-radius: 4px !important;
+    border: 1px solid #dadce0 !important;
+    background-color: #ffffff !important;
+}
+
+textarea:focus {
+    border-color: #1a73e8 !important;
+    box-shadow: 0 0 0 2px rgba(26,115,232,0.2) !important;
+}
+
+/* Output Box - Subtle and clean */
+.output-box {
+    background-color: #f8f9fa !important;
+    border: 1px solid #dadce0 !important;
+    border-radius: 8px !important;
+    color: #202124 !important;
+}
